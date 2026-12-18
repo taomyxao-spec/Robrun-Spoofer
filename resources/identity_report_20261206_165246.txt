@@ -1,0 +1,246 @@
+﻿================================================================================
+ NYX IDENTITY SNAPSHOT DIFF
+ Before: Baseline (2026-12-06 16:48:37)
+ After : Current (2026-12-06 16:52:40)
+================================================================================
+
+--- [1] HARDWARE, FIRMWARE & OS IDENTIFIERS ---
+[UNCHANGED] Disk0.GPT.DiskGuid = {7B5FD3CD-449C-4EA7-8137-24435B5F1D4E}
+[CHANGED]   Disk0.IOCTL.DeviceId.SHA256
+    Before: 8B7EA153385B557D7FE0
+    After : 4D6AD35A233ED021F669
+[UNCHANGED] Disk0.IOCTL.Firmware = 123000WD
+[UNCHANGED] Disk0.IOCTL.Model = WD Green SN3000 1TB
+[CHANGED]   Disk0.IOCTL.Serial
+    Before: E823_8FA6_BF53_0001_001B_448B_4D76_CD50.
+    After : E823_8FA6_BF53_0001_001B_447F_9B78_DE00.
+[UNCHANGED] Disk0.WMI.Model = WD Green SN3000 1TB
+[CHANGED]   Disk0.WMI.Serial
+    Before: E823_8FA6_BF53_0001_001B_448B_4D76_CD50.
+    After : E823_8FA6_BF53_0001_001B_447F_9B78_DE00.
+[CHANGED]   EventLog.Application.Records
+    Before: 2323
+    After : 0
+[CHANGED]   EventLog.Security.Records
+    Before: 15410
+    After : 53
+[CHANGED]   EventLog.System.Records
+    Before: 943
+    After : 3
+[UNCHANGED] GPU.Reg.0000.AdapterString = NVIDIA GeForce RTX 5060
+[UNCHANGED] GPU.Reg.0000.DriverDesc = NVIDIA GeForce RTX 5060
+[UNCHANGED] GPU[0].WMI.Name = NVIDIA GeForce RTX 5060
+[UNCHANGED] GPU[0].WMI.PNPDeviceID = PCI\VEN_10DE&DEV_2D05&SUBSYS_8A151043&REV_A1\A023A0BFFB2DB04800
+[CHANGED]   Monitor[0](GSM5CF5).EDID
+    Before: Serial=0x01010101 SHA256=EFB2D3461FDB8E45
+    After : Serial=0xF84C7D4F SHA256=A63CE35C49DD0F95
+[REMOVED]   Monitor[1](GSM5CF5).EDID (was: Serial=0x01010101 SHA256=F33910A7E1EC4348)
+[ADDED]     Monitor[1](SPT09AB).EDID = Serial=0x7CC1F88D SHA256=8BC8280AC4F4A3D0
+[REMOVED]   Monitor[2](SPT09AB).EDID (was: Serial=0x01010101 SHA256=BA933D2ED5A37863)
+[CHANGED]   NIC[0] Ethernet.CurrentMAC
+    Before: 02:62:58:3D:76:5A
+    After : 02:62:58:22:76:68
+[UNCHANGED] NIC[0] Ethernet.Description = Realtek PCIe GbE Family Controller
+[UNCHANGED] NIC[0] Ethernet.Guid = {32BB17C6-C322-431D-A961-4C89DFFDEB63}
+[CHANGED]   NIC[0] Ethernet.NDIS.CurrentMAC
+    Before: 02:62:58:3D:76:5A
+    After : 02:62:58:22:76:68
+[CHANGED]   NIC[0] Ethernet.NDIS.PermanentMAC
+    Before: 02:62:58:3D:76:5A
+    After : 02:62:58:22:76:68
+[CHANGED]   NIC[1] Wi-Fi.CurrentMAC
+    Before: A8:E2:91:8B:3C:D4
+    After : 02:E2:91:B3:03:9A
+[UNCHANGED] NIC[1] Wi-Fi.Description = Realtek 8851BE Wireless LAN WiFi 6 PCI-E NIC
+[UNCHANGED] NIC[1] Wi-Fi.Guid = {BE92B2B8-9E96-4D4D-B613-31A0A7299D2C}
+[CHANGED]   NIC[1] Wi-Fi.NDIS.CurrentMAC
+    Before: A8:E2:91:8B:3C:D4
+    After : 02:E2:91:B3:03:9A
+[CHANGED]   NIC[1] Wi-Fi.NDIS.PermanentMAC
+    Before: A8:E2:91:8B:3C:D4
+    After : 02:E2:91:B3:03:9A
+[ADDED]     NIC[2] Bluetooth Network Connection.CurrentMAC = A8:E2:91:2A:29:03
+[ADDED]     NIC[2] Bluetooth Network Connection.Description = Bluetooth Device (Personal Area Network)
+[ADDED]     NIC[2] Bluetooth Network Connection.Guid = {1685E310-B106-4073-9F6F-85B4F649A751}
+[ADDED]     NIC[2] Bluetooth Network Connection.NDIS.CurrentMAC = A8:E2:91:2A:29:03
+[ADDED]     NIC[2] Bluetooth Network Connection.NDIS.PermanentMAC = A8:E2:91:2A:29:03
+[REMOVED]   NIC[2] Local Area Connection* 1.CurrentMAC (was: AA:E2:91:8B:3C:D4)
+[REMOVED]   NIC[2] Local Area Connection* 1.Description (was: Microsoft Wi-Fi Direct Virtual Adapter)
+[REMOVED]   NIC[2] Local Area Connection* 1.Guid (was: {8D85491A-A465-4BF1-ABD5-1D7F4966A742})
+[REMOVED]   NIC[2] Local Area Connection* 1.NDIS.CurrentMAC (was: AA:E2:91:8B:3C:D4)
+[REMOVED]   NIC[2] Local Area Connection* 1.NDIS.PermanentMAC (was: AA:E2:91:8B:3C:D4)
+[REMOVED]   NIC[3] Local Area Connection* 2.CurrentMAC (was: AE:E2:91:8B:3C:D4)
+[REMOVED]   NIC[3] Local Area Connection* 2.Description (was: Microsoft Wi-Fi Direct Virtual Adapter #2)
+[REMOVED]   NIC[3] Local Area Connection* 2.Guid (was: {ED2C5597-A76D-4A7B-AB4D-51670419765B})
+[REMOVED]   NIC[3] Local Area Connection* 2.NDIS.CurrentMAC (was: AE:E2:91:8B:3C:D4)
+[REMOVED]   NIC[3] Local Area Connection* 2.NDIS.PermanentMAC (was: AE:E2:91:8B:3C:D4)
+[REMOVED]   NIC[4] Bluetooth Network Connection.CurrentMAC (was: A8:E2:91:8B:3C:D5)
+[REMOVED]   NIC[4] Bluetooth Network Connection.Description (was: Bluetooth Device (Personal Area Network))
+[REMOVED]   NIC[4] Bluetooth Network Connection.Guid (was: {1685E310-B106-4073-9F6F-85B4F649A751})
+[REMOVED]   NIC[4] Bluetooth Network Connection.NDIS.CurrentMAC (was: A8:E2:91:8B:3C:D5)
+[REMOVED]   NIC[4] Bluetooth Network Connection.NDIS.PermanentMAC (was: A8:E2:91:8B:3C:D5)
+[UNCHANGED] OS.BuildGuid = fbecbbde-ebbd-acef-ecda-cfbdecfdbbdb
+[UNCHANGED] OS.CodeIntegrityOptions = 0x00000001
+[UNCHANGED] OS.ComputerName.Active = DESKTOP-28B565F
+[UNCHANGED] OS.ComputerName.API = DESKTOP-28B565F
+[UNCHANGED] OS.ComputerName.Pending = DESKTOP-28B565F
+[UNCHANGED] OS.DigitalProductId = BIN(164B) SHA256:83CBC3BF97783D3A
+[UNCHANGED] OS.DigitalProductId4 = BIN(1272B) SHA256:E3C462F94FBC8D3F
+[UNCHANGED] OS.HwProfileGuid = {8B892D03-CBBD-728B-D121-474A5176090A}
+[UNCHANGED] OS.InstallDate = 1701298214
+[UNCHANGED] OS.InstallTime = 133457718153764236
+[UNCHANGED] OS.MachineGuid = 749eb8c5-047c-45c6-a14a-a1be8c4bfbc7
+[UNCHANGED] OS.MachineSID = S-1-5-21-4006469933-20310994-2536372278
+[UNCHANGED] OS.ProductId = 88786-SHA-6193653-53211
+[UNCHANGED] OS.SQMClient.MachineId = {5371F084-6FEC-FFE6-9B9A-FF34FB187BF4}
+[UNCHANGED] OS.Tcpip.Hostname = DESKTOP-28B565F
+[UNCHANGED] OS.Tcpip.NVHostname = DESKTOP-28B565F
+[UNCHANGED] RegBIOS.BaseBoardManufacturer = ASUSTeK COMPUTER INC.
+[UNCHANGED] RegBIOS.BaseBoardProduct = PRIME A620-PLUS WIFI6
+[UNCHANGED] RegBIOS.BIOSReleaseDate = 03/05/2025
+[UNCHANGED] RegBIOS.BIOSVendor = American Megatrends Inc.
+[UNCHANGED] RegBIOS.BIOSVersion = 3222
+[UNCHANGED] RegBIOS.SystemManufacturer = CyberPowerPC
+[UNCHANGED] RegBIOS.SystemProductName = GamingPC
+[UNCHANGED] RegBIOS.SystemSKU = CPPC-SYSTEM-US
+[CHANGED]   SMBIOS.RawTable.SHA256
+    Before: 56C24FAAD3D0B8BAEFA52214
+    After : 153FB37759109E6081E201BE
+[UNCHANGED] SMBIOS.T0.BiosReleaseDate = 03/05/2025
+[UNCHANGED] SMBIOS.T0.BiosVendor = American Megatrends Inc.
+[UNCHANGED] SMBIOS.T0.BiosVersion = 3222
+[UNCHANGED] SMBIOS.T1.Manufacturer = CyberPowerPC
+[UNCHANGED] SMBIOS.T1.ProductName = GamingPC
+[UNCHANGED] SMBIOS.T1.SKU = CPPC-SYSTEM-US
+[CHANGED]   SMBIOS.T1.SystemSerial
+    Before: ET8404-3462
+    After : ET8411-6564
+[CHANGED]   SMBIOS.T1.SystemUUID
+    Before: AE7524EB-1EC8-E0C6-7E4D-A0AD9F2CDAC6
+    After : D73D77AA-04D7-4769-A89F-AFB5AF253B32
+[UNCHANGED] SMBIOS.T1.Version = System Version
+[UNCHANGED] SMBIOS.T17.DIMM0.PartNumber = Unknown
+[UNCHANGED] SMBIOS.T17.DIMM0.Serial = Unknown
+[UNCHANGED] SMBIOS.T17.DIMM1.PartNumber = UD5-6000
+[CHANGED]   SMBIOS.T17.DIMM1.Serial
+    Before: 0100D519
+    After : 0100E523
+[UNCHANGED] SMBIOS.T17.DIMM2.PartNumber = Unknown
+[UNCHANGED] SMBIOS.T17.DIMM2.Serial = Unknown
+[UNCHANGED] SMBIOS.T17.DIMM3.PartNumber = HP60U40S8HA-16FRE
+[CHANGED]   SMBIOS.T17.DIMM3.Serial
+    Before: 00513773
+    After : 00518523
+[UNCHANGED] SMBIOS.T2.BaseboardManufacturer = ASUSTeK COMPUTER INC.
+[UNCHANGED] SMBIOS.T2.BaseboardProduct = PRIME A620-PLUS WIFI6
+[CHANGED]   SMBIOS.T2.BaseboardSerial
+    Before: 250352966200829
+    After : 250373123539012
+[UNCHANGED] SMBIOS.T3.ChassisManufacturer = Default string
+[UNCHANGED] SMBIOS.T3.ChassisSerial = Default string
+[UNCHANGED] SMBIOS.T4.CPU0.AssetTag = Unknown
+[UNCHANGED] SMBIOS.T4.CPU0.PartNumber = Unknown
+[UNCHANGED] SMBIOS.T4.CPU0.Serial = Unknown
+[UNCHANGED] SMBIOS.T4.CPU0.Version = AMD Ryzen 5 8400F 6-Core Processor
+[UNCHANGED] USNJournal(C:).ID = 0x01DD85E44C2DF12B FirstUsn=0
+[UNCHANGED] Volume(C:).GUID = \\?\Volume{fe2e266e-9a5b-45b5-a0ba-a223f1e2cde3}\
+[UNCHANGED] Volume(C:).Serial = 79F97290
+Identifiers summary: 19 changed, 6 added, 17 removed, 60 unchanged.
+
+--- [2] LOADED KERNEL DRIVERS ---
+[LOADED]   MSKSSRV.sys @ 0xFFFFF80523140000 (C:\WINDOWS\System32\drivers\MSKSSRV.sys)
+[REBASED]  rt640x64.sys: 0xFFFFF804CF920000 -> 0xFFFFF80523F50000
+[REBASED]  vwifibus.sys: 0xFFFFF804E5310000 -> 0xFFFFF80523100000
+[UNLOADED] vwifimp.sys (was 0xFFFFF805172F0000, C:\WINDOWS\System32\drivers\vwifimp.sys)
+[REBASED]  wdiwifi.sys: 0xFFFFF804E5210000 -> 0xFFFFF80523000000
+
+--- [3] KERNEL DRIVER SERVICES (HKLM\...\Services) ---
+(no driver service changes)
+
+--- [4] REGISTRY SNAPSHOT CHANGES (CREATED / MODIFIED / DELETED) ---
+[REG CREATED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0002\StaLastConnectedBandId = 0
+[REG CREATED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0002\StaLastConnectedChannel = 6
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0004\*IfType (was: 71)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0004\*MediaType (was: 16)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0004\*PhysicalMediaType (was: 9)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0004\BusNumber (was: 0)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0004\Characteristics (was: 9)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0004\ComponentId (was: {5d624f94-8850-40c3-a3fa-a4fd2080baf3}\vwifimp_wfd)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0004\DeviceInstanceID (was: {5d624f94-8850-40c3-a3fa-a4fd2080baf3}\vwifimp_wfd\7&5aaf9ea&0&11)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0004\DriverDate (was: 6-21-2006)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0004\DriverDateData (was: HEX:00808CA3C594C601)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0004\DriverDesc (was: Microsoft Wi-Fi Direct Virtual Adapter)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0004\DriverVersion (was: 10.0.19041.1)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0004\IfTypePreStart (was: 71)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0004\InfPath (was: netvwifimp.inf)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0004\InfSection (was: vwifimp_wfd.ndi)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0004\InstallTimeStamp (was: HEX:EA070C0000000600010031001F003001)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0004\Linkage\Export (was: \Device\{8D85491A-A465-4BF1-ABD5-1D7F4966A742})
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0004\Linkage\FilterList (was: {8D85491A-A465-4BF1-ABD5-1D7F4966A742}-{430BDADD-BAB0-41AB-A369-94B67FA5BE0A}-0000 | {8D85491A-A465-4BF1-ABD5-1D7F4966A742}-{3BFD7820-D65C-4C1B-9FEA-983A019639EA}-0000 | {8D85491A-A465-4BF1-ABD5-1D7F4966A742}-{430BDADD-BAB0-41AB-A369-94B67FA5BE0A}-0001 | {8D85491A-A465-4BF1-ABD5-1D7F4966A742}-{E475CF9A-60CD-4439-A75F-0079CE0E18A1}-0000 | {8D85491A-A465-4BF1-ABD5-1D7F4966A742}-{430BDADD-BAB0-41AB-A369-94B67FA5BE0A}-0002 | {8D85491A-A465-4BF1-ABD5-1D7F4966A742}-{B5F4D659-7DAA-4565-8E41-BE220ED60542}-0000 | {8D85491A-A465-4BF1-ABD5-1D7F4966A742}-{430BDADD-BAB0-41AB-A369-94B67FA5BE0A}-0003 | {8D85491A-A465-4BF1-ABD5-1D7F4966A742}-{B70D6460-3635-4D42-B866-B8AB1A24454C}-0000 | {8D85491A-A465-4BF1-ABD5-1D7F4966A742}-{430BDADD-BAB0-41AB-A369-94B67FA5BE0A}-0004)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0004\Linkage\RootDevice (was: {8D85491A-A465-4BF1-ABD5-1D7F4966A742})
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0004\Linkage\UpperBind (was: lltdio | MsLldp | Ndisuio | RasPppoe | RDMANDK | rspndr | Tcpip | Tcpip6)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0004\MatchingDeviceId (was: {5d624f94-8850-40c3-a3fa-a4fd2080baf3}\vwifimp_wfd)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0004\Ndi\Service (was: vwifimp)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0004\NetCfgInstanceId (was: {8D85491A-A465-4BF1-ABD5-1D7F4966A742})
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0004\NetLuidIndex (was: 32769)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0004\NetworkInterfaceInstallTimestamp (was: 133831672014348436)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0004\PortAuthReceiveAuthorizationState (was: 1)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0004\PortAuthReceiveControlState (was: 2)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0004\PortAuthSendAuthorizationState (was: 1)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0004\PortAuthSendControlState (was: 2)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0004\ProviderName (was: Microsoft)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0005\*IfType (was: 71)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0005\*MediaType (was: 16)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0005\*PhysicalMediaType (was: 9)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0005\BusNumber (was: 0)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0005\Characteristics (was: 9)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0005\ComponentId (was: {5d624f94-8850-40c3-a3fa-a4fd2080baf3}\vwifimp_wfd)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0005\DeviceInstanceID (was: {5d624f94-8850-40c3-a3fa-a4fd2080baf3}\vwifimp_wfd\7&5aaf9ea&0&12)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0005\DriverDate (was: 6-21-2006)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0005\DriverDateData (was: HEX:00808CA3C594C601)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0005\DriverDesc (was: Microsoft Wi-Fi Direct Virtual Adapter)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0005\DriverVersion (was: 10.0.19041.1)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0005\IfTypePreStart (was: 71)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0005\InfPath (was: netvwifimp.inf)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0005\InfSection (was: vwifimp_wfd.ndi)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0005\InstallTimeStamp (was: HEX:EA070C0000000600010035000500D502)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0005\Linkage\Export (was: \Device\{ED2C5597-A76D-4A7B-AB4D-51670419765B})
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0005\Linkage\FilterList (was: {ED2C5597-A76D-4A7B-AB4D-51670419765B}-{430BDADD-BAB0-41AB-A369-94B67FA5BE0A}-0000 | {ED2C5597-A76D-4A7B-AB4D-51670419765B}-{3BFD7820-D65C-4C1B-9FEA-983A019639EA}-0000 | {ED2C5597-A76D-4A7B-AB4D-51670419765B}-{430BDADD-BAB0-41AB-A369-94B67FA5BE0A}-0001 | {ED2C5597-A76D-4A7B-AB4D-51670419765B}-{E475CF9A-60CD-4439-A75F-0079CE0E18A1}-0000 | {ED2C5597-A76D-4A7B-AB4D-51670419765B}-{430BDADD-BAB0-41AB-A369-94B67FA5BE0A}-0002 | {ED2C5597-A76D-4A7B-AB4D-51670419765B}-{B5F4D659-7DAA-4565-8E41-BE220ED60542}-0000 | {ED2C5597-A76D-4A7B-AB4D-51670419765B}-{430BDADD-BAB0-41AB-A369-94B67FA5BE0A}-0003 | {ED2C5597-A76D-4A7B-AB4D-51670419765B}-{B70D6460-3635-4D42-B866-B8AB1A24454C}-0000 | {ED2C5597-A76D-4A7B-AB4D-51670419765B}-{430BDADD-BAB0-41AB-A369-94B67FA5BE0A}-0004)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0005\Linkage\RootDevice (was: {ED2C5597-A76D-4A7B-AB4D-51670419765B})
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0005\Linkage\UpperBind (was: lltdio | MsLldp | Ndisuio | RasPppoe | RDMANDK | rspndr | Tcpip | Tcpip6)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0005\MatchingDeviceId (was: {5d624f94-8850-40c3-a3fa-a4fd2080baf3}\vwifimp_wfd)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0005\Ndi\Service (was: vwifimp)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0005\NetCfgInstanceId (was: {ED2C5597-A76D-4A7B-AB4D-51670419765B})
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0005\NetLuidIndex (was: 32770)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0005\NetworkInterfaceInstallTimestamp (was: 133851850135704511)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0005\PortAuthReceiveAuthorizationState (was: 1)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0005\PortAuthReceiveControlState (was: 2)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0005\PortAuthSendAuthorizationState (was: 1)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0005\PortAuthSendControlState (was: 2)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0005\ProviderName (was: Microsoft)
+[REG CREATED]  HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\LastDeleteDate = HEX:FFC4E611E585DD01
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Enum\DISPLAY\GSM5CF5\1&8713bca&0&UID0\Address (was: 0)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Enum\DISPLAY\GSM5CF5\1&8713bca&0&UID0\Capabilities (was: 228)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Enum\DISPLAY\GSM5CF5\1&8713bca&0&UID0\ClassGUID (was: {4d36e96e-e325-11ce-bfc1-08002be10318})
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Enum\DISPLAY\GSM5CF5\1&8713bca&0&UID0\CompatibleIDs (was: *PNP09FF)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Enum\DISPLAY\GSM5CF5\1&8713bca&0&UID0\ConfigFlags (was: 0)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Enum\DISPLAY\GSM5CF5\1&8713bca&0&UID0\ContainerID (was: {5db39f5c-9996-5ecc-ad2c-2afc597d588e})
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Enum\DISPLAY\GSM5CF5\1&8713bca&0&UID0\Device Parameters\EDID (was: BIN(128B) SHA256:EFB2D3461FDB8E45)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Enum\DISPLAY\GSM5CF5\1&8713bca&0&UID0\Device Parameters\WDF\(key) (was: (exists))
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Enum\DISPLAY\GSM5CF5\1&8713bca&0&UID0\DeviceDesc (was: @monitor.inf,%pnpmonitor.devicedesc%;Generic PnP Monitor)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Enum\DISPLAY\GSM5CF5\1&8713bca&0&UID0\Driver (was: {4d36e96e-e325-11ce-bfc1-08002be10318}\0000)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Enum\DISPLAY\GSM5CF5\1&8713bca&0&UID0\HardwareID (was: MONITOR\GSM5CF5)
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Enum\DISPLAY\GSM5CF5\1&8713bca&0&UID0\Mfg (was: @monitor.inf,%generic%;(Standard monitor types))
+[REG DELETED]  HKLM\SYSTEM\CurrentControlSet\Enum\DISPLAY\GSM5CF5\1&8713bca&0&UID0\Service (was: monitor)
+[REG MODIFIED] HKLM\SYSTEM\CurrentControlSet\Enum\DISPLAY\GSM5CF5\5&428c1eb&0&UID4354\Device Parameters\EDID
+    Before: BIN(128B) SHA256:F33910A7E1EC4348
+    After : BIN(128B) SHA256:A63CE35C49DD0F95
+[REG MODIFIED] HKLM\SYSTEM\CurrentControlSet\Enum\DISPLAY\SPT09AB\5&428c1eb&0&UID4352\Device Parameters\EDID
+    Before: BIN(128B) SHA256:BA933D2ED5A37863
+    After : BIN(128B) SHA256:8BC8280AC4F4A3D0
+[REG CREATED]  HKLM\SYSTEM\CurrentControlSet\Services\Tcpip\Parameters\TcpTimedWaitDelay = 30
+Registry snapshot summary: 4 created, 2 modified, 71 deleted.
+
+--- [5] FILE SNAPSHOT CHANGES (CREATED / MODIFIED / DELETED) ---
+File snapshot summary: 0 created, 0 modified, 0 deleted.
+
